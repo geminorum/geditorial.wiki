@@ -1,1 +1,3 @@
-Welcome to the geditorial wiki!
+Welcome to the gEditorial wiki!
+
+[[Modules]]
