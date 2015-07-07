@@ -1,34 +1,34 @@
 ###gEditorial shipped with these modules:
 
-#####Audit (Content Inventory Tools)
+##### [[Audit|Modules Audit]] (Content Inventory Tools)
 Adding auditing functionality to WordPress with custom taxonomies.
 
-#####Comments
+##### [[Comments|Modules Comments]]
 Series of tools to help better managing the comments on a magazine
 
-#####Contests
+##### [[Contests|Modules Contests]]
 Set of tools to create and manage text contests and/or gather assignments.
 
-#####Divisions
+##### [[Divisions|Modules Divisions]]
 Post Divisions Management
 
-#####Entry
+##### [[Entry|Modules Entry]]
 Posts Entries, Wiki-like
 
-#####Like
+##### [[Like|Modules Like]]
 Like Button for Posts and Comments
 
-#####Magazine
+##### [[Magazine|Modules Magazine]]
 Issue Management for Magazines
 
-#####Meta
+##### [[Meta|Modules Meta]]
 Metadata, magazine style.
 
-#####Series
+##### [[Series|Modules Series]]
 Post Series Management
 
-#####Specs
+##### [[Specs|Modules Specs]]
 Post Specifications Management
 
-#####Tweaks
+##### [[Tweaks|Modules Tweaks]]
 Admin UI Enhancement
