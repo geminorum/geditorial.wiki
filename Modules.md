@@ -1,4 +1,4 @@
-### gEditorial shipped with these modules:
+[gEditorial](http://geminorum.ir/wordpress/geditorial) shipped with these modules:
 
 ##### [[Audit|Modules Audit]] (Content Inventory Tools)
 Adding auditing functionality to WordPress with custom taxonomies.
