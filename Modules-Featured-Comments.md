@@ -1,4 +1,4 @@
-#####Comments
+##### Featured Comments
 Series of tools to help better managing the comments on a magazine
 
 Features
