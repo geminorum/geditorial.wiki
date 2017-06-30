@@ -3,20 +3,25 @@
 - [[Audit|Modules Audit]]: Content Inventory Tools
 - [[Book|Modules Book]]: Online House of Publications
 - [[Contest|Modules Contest]]: Contest Management
-- [[Drafts|Modules Drafts]]: Tools to work with drafts
+- [[Drafts|Modules Drafts]]: Tools to Work With Drafts
 - [[Entry|Modules Entry]]: Wiki-like Posts Entries
-- [[Estimated|Modules Estimated]]: Calculates an average required time to complete reading a post.
-- [[Event|Modules Event]]: Events Integrated
-- [[Home|Modules Home]]: Home Page Customized
-- [[Like|Modules Like]]: Like Button for Posts and Comments
-- [[Magazine|Modules Magazine]]: Issue Management for Magazines
-- [[Meta|Modules Meta]]: Metadata, magazine style.
-- [[Modified|Modules Modified]]: Last modifications to the site
-- [[Ortho|Modules Ortho]]: Orthography Tools
+- [[Estimated|Modules Estimated]]: Average Required Reading Time
+- [[Event|Modules Event]]: Integrated Events
+- [[Headings|Modules Headings]]: Table of Contents
+- [[Home|Modules Home]]: Customized Homepage
+- [[Like|Modules Like]]: Button for Guests & Users
+- [[Magazine|Modules Magazine]]: Magazine Issue Management
+- [[Meta|Modules Meta]]: Curated Metadata
+- [[Modified|Modules Modified]]: Last Modifications
+- [[Ortho|Modules Ortho]]: Persian Orthography Tools
+- [[Pitches|Modules Pitches]]: Keep Track of Ideas
 - [[Reshare|Modules Reshare]]: Contents from Other Sources
 - [[Revisions|Modules Revisions]]: Revision Management
-- [[Specifications|Modules Specs]]: Post Specifications Management
+- [[Series|Modules Series]]: List Posts in Series
+- [[Shortcodes|Modules Shortcodes]]: Shortcode Tools
+- [[Specifications|Modules Specs]]: Post Specifications
 - [[Terms|Modules Terms]]: Taxonomy & Term Tools
 - [[Today|Modules Today]]: The day in History
+- [[Tube|Modules Tube]]: Video Clip Managment
 - [[Tweaks|Modules Tweaks]]: Admin UI Enhancement
 - [[Users|Modules Users]]: Editorial Users
