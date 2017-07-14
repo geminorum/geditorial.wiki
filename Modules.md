@@ -1,11 +1,13 @@
 [gEditorial](http://geminorum.ir/wordpress/geditorial) shipped with these modules:
 
+- [[Alphabet|Modules Alphabet]]: A to Z Lists for Post Types, Taxonomies and Users
 - [[Audit|Modules Audit]]: Content Inventory Tools
 - [[Book|Modules Book]]: Online House of Publications
 - [[Contest|Modules Contest]]: Contest Management
 - [[Drafts|Modules Drafts]]: Tools to Work With Drafts
 - [[Entry|Modules Entry]]: Wiki-like Posts Entries
 - [[Estimated|Modules Estimated]]: Average Required Reading Time
+- [[Importer|Modules Importer]]: Import and Export Tools
 - [[Event|Modules Event]]: Integrated Events
 - [[Headings|Modules Headings]]: Table of Contents
 - [[Home|Modules Home]]: Customized Homepage
@@ -17,9 +19,11 @@
 - [[Pitches|Modules Pitches]]: Keep Track of Ideas
 - [[Reshare|Modules Reshare]]: Contents from Other Sources
 - [[Revisions|Modules Revisions]]: Revision Management
+- [[Roles|Modules Roles]]: Member & Role Managment
 - [[Series|Modules Series]]: List Posts in Series
 - [[Shortcodes|Modules Shortcodes]]: Shortcode Tools
 - [[Specifications|Modules Specs]]: Post Specifications
+- [[Team|Modules Team]]: Profiles for Editorial Teams
 - [[Terms|Modules Terms]]: Taxonomy & Term Tools
 - [[Today|Modules Today]]: The day in History
 - [[Tube|Modules Tube]]: Video Clip Managment
