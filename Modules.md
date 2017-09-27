@@ -1,8 +1,11 @@
 [gEditorial](http://geminorum.ir/wordpress/geditorial) shipped with these modules:
 
 - [[Alphabet|Modules Alphabet]]: A to Z Lists for Post Types, Taxonomies and Users
+- [[Attachments|Modules Attachments]]: Attachment Management
 - [[Audit|Modules Audit]]: Content Inventory Tools
 - [[Book|Modules Book]]: Online House of Publications
+- [[Calendar|Modules Calendar]]: Viewing Upcoming Content in a Customizable Calendar
+- [[Connected|Modules Connected]]: Posts to Posts Extended
 - [[Contest|Modules Contest]]: Contest Management
 - [[Drafts|Modules Drafts]]: Tools to Work With Drafts
 - [[Entry|Modules Entry]]: Wiki-like Posts Entries
@@ -13,6 +16,7 @@
 - [[Home|Modules Home]]: Customized Homepage
 - [[Like|Modules Like]]: Button for Guests & Users
 - [[Magazine|Modules Magazine]]: Magazine Issue Management
+- [[Markdown|Modules Markdown]]: Write Posts in Markdown
 - [[Meta|Modules Meta]]: Curated Metadata
 - [[Modified|Modules Modified]]: Last Modifications
 - [[Ortho|Modules Ortho]]: Persian Orthography Tools
@@ -29,3 +33,4 @@
 - [[Tube|Modules Tube]]: Video Clip Managment
 - [[Tweaks|Modules Tweaks]]: Admin UI Enhancement
 - [[Users|Modules Users]]: Editorial Users
+- [[Widgets|Modules Widgets]]: Carefully Customized Widgets
