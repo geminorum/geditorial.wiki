@@ -5,6 +5,7 @@
 - [[Audit|Modules Audit]]: Content Inventory Tools
 - [[Book|Modules Book]]: Online House of Publications
 - [[Calendar|Modules Calendar]]: Viewing Upcoming Content in a Customizable Calendar
+- [[Collect|Modules Collect]]: Create and use Collections of Posts
 - [[Connected|Modules Connected]]: Posts to Posts Extended
 - [[Contest|Modules Contest]]: Contest Management
 - [[Drafts|Modules Drafts]]: Tools to Work With Drafts
@@ -12,6 +13,7 @@
 - [[Estimated|Modules Estimated]]: Average Required Reading Time
 - [[Importer|Modules Importer]]: Import and Export Tools
 - [[Event|Modules Event]]: Integrated Events
+- [[Gallery|Modules Gallery]]: Photo Directory
 - [[Headings|Modules Headings]]: Table of Contents
 - [[Home|Modules Home]]: Customized Homepage
 - [[Like|Modules Like]]: Button for Guests & Users
@@ -33,4 +35,5 @@
 - [[Tube|Modules Tube]]: Video Clip Managment
 - [[Tweaks|Modules Tweaks]]: Admin UI Enhancement
 - [[Users|Modules Users]]: Editorial Users
+- [[Views|Modules Views]]: Customized Page Views
 - [[Widgets|Modules Widgets]]: Carefully Customized Widgets
