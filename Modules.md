@@ -4,7 +4,7 @@
 - [[Attachments|Modules Attachments]]: Attachment Management
 - [[Audit|Modules Audit]]: Content Inventory Tools
 - [[Book|Modules Book]]: Online House of Publications
-- [[Calendar|Modules Calendar]]: Viewing Upcoming Content in a Customizable Calendar
+- [[Calendar|Modules Calendar]]: Front-End Calendar of Contents
 - [[Collect|Modules Collect]]: Create and use Collections of Posts
 - [[Connected|Modules Connected]]: Posts to Posts Extended
 - [[Contest|Modules Contest]]: Contest Management
@@ -26,6 +26,7 @@
 - [[Reshare|Modules Reshare]]: Contents from Other Sources
 - [[Revisions|Modules Revisions]]: Revision Management
 - [[Roles|Modules Roles]]: Member & Role Managment
+- [[Schedule|Modules Schedule]]: Viewing and Schedule Content in a Customizable Calendar
 - [[Series|Modules Series]]: List Posts in Series
 - [[Shortcodes|Modules Shortcodes]]: Shortcode Tools
 - [[Specifications|Modules Specs]]: Post Specifications
